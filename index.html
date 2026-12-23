@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elvan Latief — Photography</title>
+<meta name="claude:search" content="A photography portfolio website: a masonry gallery of twenty photographs in three columns on a white page, with the photographer's name at the top. Clicking a photo opens it full screen with previous and next controls. Also called a photo gallery or portfolio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f0f);--ink:light-dark(#141414,#f2f2f2);--muted:light-dark(#5f5f5f,#a6a6a6);--line:light-dark(#e6e6e6,#262626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 32px;padding:40px 0 32px}
+header h1{margin:0;font-size:20px;font-weight:600;letter-spacing:-0.01em}
+header p{margin:4px 0 0;color:var(--muted)}
+header .meta{text-align:right;color:var(--muted);font-size:13px}
+header .meta strong{display:block;color:var(--ink);font-weight:500;font-size:14px}
+</style>
+<div class="wrap">
+<header>
+<div><h1>Elvan Latief</h1><p>Photographs from the places I've lived and travelled.</p></div>
+<div class="meta"><strong>Photography</strong>15 photographs</div>
+</header>
+<style>
+.grid{--h:360px;display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:900px){.grid{--h:230px;gap:8px}}
+@media (max-width:520px){.grid{--h:130px;gap:6px}header .meta{text-align:left}}
+figure{margin:0;flex-shrink:1;flex-basis:calc(var(--ar) * var(--h));max-width:calc(var(--ar) * var(--h) * 2.4)}
+figure button{display:block;width:100%;aspect-ratio:var(--ar);padding:0;border:0;background:var(--line);cursor:zoom-in;overflow:hidden}
+figure button:focus-visible{outline:3px solid #2f6bff;outline-offset:2px}
+figure img{display:block;width:100%;height:100%;object-fit:cover;transition:opacity .2s}
+figure button:hover img{opacity:.88}
+</style>
+<main class="grid" id="grid">
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="0" aria-label="Open photo 1: Two skyscrapers seen from below at night, in black and white"><img src="images/01-towers-bw.jpg" width="1440" height="1800" alt="Two skyscrapers seen from below at night, in black and white" loading="eager" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="1" aria-label="Open photo 2: Curved towers lit at night, reflected in still water"><img src="images/03-crescent-towers.jpg" width="1440" height="1800" alt="Curved towers lit at night, reflected in still water" loading="eager" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="2" aria-label="Open photo 3: A DJ on a beach stage at night with a sail-shaped tower behind"><img src="images/14-dj-sail-tower.jpg" width="1440" height="1800" alt="A DJ on a beach stage at night with a sail-shaped tower behind" loading="eager" decoding="async"></button></figure>
+<figure style="--ar:1.7769;flex-grow:177.7"><button type="button" data-i="3" aria-label="Open photo 4: A car with its lights on in the desert at dusk"><img src="images/08-car-desert-night.jpg" width="1800" height="1013" alt="A car with its lights on in the desert at dusk" loading="eager" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="4" aria-label="Open photo 5: Friends resting on a floodlit football pitch at night"><img src="images/15-football-night.jpg" width="1008" height="1260" alt="Friends resting on a floodlit football pitch at night" loading="eager" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="5" aria-label="Open photo 6: Palm trees and a pool reflecting a pink sunset over the sea"><img src="images/05-pink-pool-palms.jpg" width="1440" height="1800" alt="Palm trees and a pool reflecting a pink sunset over the sea" loading="eager" decoding="async"></button></figure>
+<figure style="--ar:1.7769;flex-grow:177.7"><button type="button" data-i="6" aria-label="Open photo 7: Tree-lined residential street under a pink and orange sunset"><img src="images/21-street-sunset-sign.jpg" width="1800" height="1013" alt="Tree-lined residential street under a pink and orange sunset" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:1.7769;flex-grow:177.7"><button type="button" data-i="7" aria-label="Open photo 8: Friends standing in the sea, silhouetted against the setting sun"><img src="images/18-swim-sunset.jpg" width="1800" height="1013" alt="Friends standing in the sea, silhouetted against the setting sun" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="8" aria-label="Open photo 9: Horse riders on a sandy track at sunset"><img src="images/02-riders-sunset.jpg" width="1440" height="1800" alt="Horse riders on a sandy track at sunset" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="9" aria-label="Open photo 10: Sun setting over rolling sand dunes"><img src="images/09-dunes-sunset.jpg" width="1440" height="1800" alt="Sun setting over rolling sand dunes" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:1.7775;flex-grow:177.8"><button type="button" data-i="10" aria-label="Open photo 11: Infinity pool facing sandstone rock formations at dusk"><img src="images/04-infinity-pool.jpg" width="1502" height="845" alt="Infinity pool facing sandstone rock formations at dusk" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:1.7769;flex-grow:177.7"><button type="button" data-i="11" aria-label="Open photo 12: White stone museum on the waterfront at dusk"><img src="images/11-museum-waterfront.jpg" width="1800" height="1013" alt="White stone museum on the waterfront at dusk" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="12" aria-label="Open photo 13: Suspension bridge between stone castle towers"><img src="images/07-castle-bridge.jpg" width="1440" height="1800" alt="Suspension bridge between stone castle towers" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:0.8000;flex-grow:80.0"><button type="button" data-i="13" aria-label="Open photo 14: A flock of white birds flying past a forested island"><img src="images/12-birds-island.jpg" width="1440" height="1800" alt="A flock of white birds flying past a forested island" loading="lazy" decoding="async"></button></figure>
+<figure style="--ar:1.7769;flex-grow:177.7"><button type="button" data-i="14" aria-label="Open photo 15: Green islands in a turquoise sea seen from a hilltop"><img src="images/06-islands-aerial.jpg" width="1800" height="1013" alt="Green islands in a turquoise sea seen from a hilltop" loading="lazy" decoding="async"></button></figure>
+</main>
+<style>
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:32px 0 48px;margin-top:28px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+<footer><span>© 2026 Elvan Latief</span><span>All photographs by Elvan Latief</span></footer>
+</div>
+<style>
+#lb{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;height:100dvh;background:rgba(8,8,8,.96);color:#f2f2f2}
+#lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#lb::backdrop{background:rgba(8,8,8,.96)}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-size:13px;color:#bdbdbd}
+#lb .stage{display:flex;align-items:center;justify-content:center;padding:0 12px;touch-action:pan-y}
+#lb img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+#lb .nav{display:flex;justify-content:center;gap:12px;padding:10px 12px 18px}
+#lb button{min-width:44px;min-height:44px;padding:0 16px;border:1px solid #3a3a3a;border-radius:999px;background:transparent;color:#f2f2f2;font:inherit;cursor:pointer}
+#lb button:hover{background:#222}
+#lb button:focus-visible{outline:3px solid #6f9bff;outline-offset:2px}
+</style>
+<dialog id="lb" aria-label="Photo viewer">
+<div class="bar"><span id="lbCount"></span><button type="button" id="lbClose" aria-label="Close">Close</button></div>
+<div class="stage" id="lbStage"><img id="lbImg" alt=""></div>
+<div class="nav"><button type="button" id="lbPrev">Previous</button><button type="button" id="lbNext">Next</button></div>
+</dialog>
+<script>
+{
+const photos = [{"src": "images/01-towers-bw.jpg", "alt": "Two skyscrapers seen from below at night, in black and white"}, {"src": "images/03-crescent-towers.jpg", "alt": "Curved towers lit at night, reflected in still water"}, {"src": "images/14-dj-sail-tower.jpg", "alt": "A DJ on a beach stage at night with a sail-shaped tower behind"}, {"src": "images/08-car-desert-night.jpg", "alt": "A car with its lights on in the desert at dusk"}, {"src": "images/15-football-night.jpg", "alt": "Friends resting on a floodlit football pitch at night"}, {"src": "images/05-pink-pool-palms.jpg", "alt": "Palm trees and a pool reflecting a pink sunset over the sea"}, {"src": "images/21-street-sunset-sign.jpg", "alt": "Tree-lined residential street under a pink and orange sunset"}, {"src": "images/18-swim-sunset.jpg", "alt": "Friends standing in the sea, silhouetted against the setting sun"}, {"src": "images/02-riders-sunset.jpg", "alt": "Horse riders on a sandy track at sunset"}, {"src": "images/09-dunes-sunset.jpg", "alt": "Sun setting over rolling sand dunes"}, {"src": "images/04-infinity-pool.jpg", "alt": "Infinity pool facing sandstone rock formations at dusk"}, {"src": "images/11-museum-waterfront.jpg", "alt": "White stone museum on the waterfront at dusk"}, {"src": "images/07-castle-bridge.jpg", "alt": "Suspension bridge between stone castle towers"}, {"src": "images/12-birds-island.jpg", "alt": "A flock of white birds flying past a forested island"}, {"src": "images/06-islands-aerial.jpg", "alt": "Green islands in a turquoise sea seen from a hilltop"}];
+const lb = document.getElementById('lb'), img = document.getElementById('lbImg'), count = document.getElementById('lbCount');
+let cur = 0;
+const show = i => {
+  cur = (i + photos.length) % photos.length;
+  img.src = photos[cur].src;
+  img.alt = photos[cur].alt;
+  count.textContent = (cur + 1) + ' / ' + photos.length;
+};
+document.getElementById('grid').addEventListener('click', e => {
+  const b = e.target.closest('button[data-i]');
+  if (!b) return;
+  show(+b.dataset.i);
+  lb.showModal();
+});
+document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+document.getElementById('lbClose').addEventListener('click', () => lb.close());
+document.getElementById('lbStage').addEventListener('click', e => { if (e.target !== img) lb.close(); });
+lb.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') show(cur - 1);
+  else if (e.key === 'ArrowRight') show(cur + 1);
+});
+let x0 = null;
+lb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+lb.addEventListener('touchend', e => {
+  if (x0 === null) return;
+  const dx = e.changedTouches[0].clientX - x0;
+  if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+  x0 = null;
+});
+}
+</script>
+</body>
+</html>
