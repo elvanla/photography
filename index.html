@@ -31,9 +31,9 @@ header .meta strong{display:block;color:var(--ink);font-weight:500;font-size:14p
 <div class="meta"><strong>Photography</strong>15 photographs</div>
 </header>
 <style>
-.grid{--h:360px;display:flex;flex-wrap:wrap;gap:12px}
-@media (max-width:900px){.grid{--h:230px;gap:8px}}
-@media (max-width:520px){.grid{--h:130px;gap:6px}header .meta{text-align:left}}
+.grid{--h:min(360px,calc((min(1240px,100vw) - 2 * clamp(16px,3vw,32px) - 40px) / 2.6));display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:900px){.grid{gap:8px}}
+@media (max-width:520px){.grid{gap:6px}header .meta{text-align:left}}
 figure{margin:0;flex-shrink:1;flex-basis:calc(var(--ar) * var(--h));max-width:calc(var(--ar) * var(--h) * 2.4)}
 figure button{display:block;width:100%;aspect-ratio:var(--ar);padding:0;border:0;background:var(--line);cursor:zoom-in;overflow:hidden}
 figure button:focus-visible{outline:3px solid #2f6bff;outline-offset:2px}
